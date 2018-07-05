@@ -20,6 +20,16 @@
 
 ![](https://github.com/xfce/Homekit-accessory/raw/master/img/Homekit-dimmer_4.jpg)
 
+## 3D外壳实物安装
+
+![](https://github.com/xfce/Homekit-accessory/raw/master/img/Homekit-dimmer_8.jpg)
+
+![](https://github.com/xfce/Homekit-accessory/raw/master/img/Homekit-dimmer_7.jpg)
+
+![](https://github.com/xfce/Homekit-accessory/raw/master/img/Homekit-dimmer_6.jpg)
+
+![](https://github.com/xfce/Homekit-accessory/raw/master/img/Homekit-dimmer_5.jpg)
+
 
 
 ## 模块使用设置
