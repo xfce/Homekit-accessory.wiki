@@ -28,9 +28,6 @@
 
 ![](https://github.com/xfce/Homekit-accessory/raw/master/img/Homekit-dimmer_6.jpg)
 
-![](https://github.com/xfce/Homekit-accessory/raw/master/img/Homekit-dimmer_5.jpg)
-
-
 
 ## 模块使用设置
 
