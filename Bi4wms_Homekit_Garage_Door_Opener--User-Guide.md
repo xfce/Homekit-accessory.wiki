@@ -1,8 +1,7 @@
 # Bi4wms_Homekit车库门控制器使用说明
 
-## 一）模块功能简介
-
 ***
+## 一）模块功能简介
 
 ### 1）物理按键输入3个： 开门、关门、停止、按键低电平1秒以上(可定制)作用，在homekit中反馈联动；
 ### 2）输入检测3个：开门到位，关门到位，遇阻停止，低电平有效，homekit中联动反馈；
@@ -12,10 +11,12 @@
 ### 6）控制器供电方式：5V直流 或者 220V交流；
 ### 7）输入输出接口与主控制系统完全隔离。
 
+***
 ## 二）模块3D图
 
 ![](https://github.com/xfce/Homekit-accessory/raw/master/img/garage_opener/bi4wms_garage_opener_3d.jpg)
 
+***
 ## 三）实物展示
 
 ![](https://github.com/xfce/Homekit-accessory/raw/master/img/garage_opener/garage_PCBA.jpg)
@@ -26,6 +27,7 @@
 
 ![](https://github.com/xfce/Homekit-accessory/raw/master/img/garage_opener/garage_PCBA_with_case3.jpg)
 
+***
 ## 四）接口说明
 
 ![](https://github.com/xfce/Homekit-accessory/raw/master/img/garage_opener/bi4wms_garage_opener_3d.jpg)
@@ -52,7 +54,7 @@
 #### COM2: 开门继电器公共端
 
 
-
+***
 ## 五）模块使用设置
 
 ### 1）按照图纸连接，检查确认后再上电
