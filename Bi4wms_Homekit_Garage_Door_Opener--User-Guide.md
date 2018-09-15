@@ -26,6 +26,8 @@
 
 ## 接口说明
 
+![](https://github.com/xfce/Homekit-accessory/raw/master/img/garage_opener/bi4wms_garage_opener_3d.jpg)
+
 板子上方接口，从左到右
 L,N,PE: 220V 交流供电
 GND,5V: 5V 直流供电
@@ -47,7 +49,7 @@ COM1: 关门继电器公共端
 NO2:  开门继电器常开端
 COM2: 开门继电器公共端
 
-![](https://github.com/xfce/Homekit-accessory/raw/master/img/garage_opener/garage_PCBA_with_case.jpg)
+
 
 ## 模块使用设置
 
