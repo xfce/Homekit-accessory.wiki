@@ -28,26 +28,26 @@
 
 ![](https://github.com/xfce/Homekit-accessory/raw/master/img/garage_opener/bi4wms_garage_opener_3d.jpg)
 
-板子上方接口，从左到右
-L,N,PE: 220V 交流供电
-GND,5V: 5V 直流供电
-Reconfig按键：长按5秒以上，恢复出厂设置，即重新加入局域网，进行homekit配对
-Reset按键：系统复位
+###板子上方接口，从左到右
+####L,N,PE: 220V 交流供电
+####GND,5V: 5V 直流供电
+####Reconfig按键：长按5秒以上，恢复出厂设置，即重新加入局域网，进行homekit配对
+####Reset按键：系统复位
 
-板子下方接口，从左到右
-5VISO:输入输出隔离5V电源
-GISO：输入输出隔离地
-GISO：输入输出隔离地
-OPEN: 开门按键
-CLOSE:关门按键
-STOP: 停止按键
-O-D:  开门到位检测
-C-D:  关门到位检测
-OB-D: 遇阻检测
-NO1:  关门继电器常开端
-COM1: 关门继电器公共端
-NO2:  开门继电器常开端
-COM2: 开门继电器公共端
+###板子下方接口，从左到右
+####5VISO:输入输出隔离5V电源
+####GISO：输入输出隔离地
+####GISO：输入输出隔离地
+####OPEN: 开门按键
+####CLOSE:关门按键
+####STOP: 停止按键
+####O-D:  开门到位检测
+####C-D:  关门到位检测
+####OB-D: 遇阻检测
+####NO1:  关门继电器常开端
+####COM1: 关门继电器公共端
+####NO2:  开门继电器常开端
+####COM2: 开门继电器公共端
 
 
 
