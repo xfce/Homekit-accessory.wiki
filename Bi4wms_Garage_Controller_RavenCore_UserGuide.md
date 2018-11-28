@@ -32,6 +32,8 @@
 
 ![](https://github.com/xfce/Homekit-accessory/raw/master/img/garage_opener/bi4wms_garage_opener_3d.jpg)
 
+![](https://github.com/xfce/Homekit-accessory/raw/master/img/garage_opener/bi4wmsRavenCore_garage_wire.jpg)
+
 ### 板子上方接口，从左到右
 #### L,N,PE: 110V/220V 交流供电
 #### GND,5V: 5V 直流供电
