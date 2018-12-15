@@ -1,5 +1,5 @@
 ***
-重要提示：目前已经支持OTA升级，默认发出的控制器已经设置好，后续RavenCore更新，我会在https://github.com/xfce/bi4wms 同步更新，用户只需要将firmware update功能打开即可。
+**重要提示：目前已经支持OTA升级，默认发出的控制器已经设置好，后续RavenCore更新，我会在https://github.com/xfce/bi4wms 同步更新，用户只需要将firmware update功能打开即可。**
 
 ## 一）简要说明
 
