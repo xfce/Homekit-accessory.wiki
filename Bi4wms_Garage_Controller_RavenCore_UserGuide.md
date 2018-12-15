@@ -1,4 +1,6 @@
 ***
+重要提示：目前已经支持OTA升级，默认发出的控制器已经设置好，后续RavenCore更新，我会在https://github.com/xfce/bi4wms 同步更新，用户只需要将firmware update功能打开即可。
+
 ## 一）简要说明
 
 根据Bi4wms_Garage_Controller的硬件对RavenCore车库门控制器的固件进行全面定制，完全保留使用了RavenCore的车库门控制器功能
@@ -39,7 +41,7 @@
 
 RavenCore接线说明
 
-![](https://github.com/xfce/Homekit-accessory/raw/master/img/garage_opener/bi4wmsRavenCore_garage_wire.jpg)
+![](https://github.com/xfce/Homekit-accessory/raw/master/img/garage_opener/bi4wmsRavenCore_garage_wire1.png)
 
 ***
 ## 五）模块使用设置
@@ -54,4 +56,5 @@ RavenCore接线说明
 ![](https://github.com/xfce/Homekit-accessory/raw/master/img/garage_opener/bi4wmsRavenCore_garage_eve_setting.jpg)
 
 ## 六）交流沟通
+
 QQ群：397560685 
